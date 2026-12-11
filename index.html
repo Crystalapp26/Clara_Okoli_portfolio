@@ -10,7 +10,7 @@
     :root{--ink:#142b2b;--muted:#627574;--green:#176b57;--mint:#dcefe7;--paper:#f6f8f5;--white:#fff;--line:#dfe7e1;--gold:#d4a64e}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
     a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--green)}
-    .hero{background:var(--ink);color:white;padding:84px 0 78px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#9ed5bf;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;max-width:800px;margin:18px 0}.hero h1 em{font-style:normal;color:#9ed5bf}.hero p{max-width:680px;color:#d2dfda;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;background:#a9dec7;color:#102b2b}.btn.alt{background:transparent;color:white;border:1px solid #ffffff70}
+    .hero{background:var(--ink);color:white;padding:84px 0 78px;position:relative;overflow:hidden}.hero .wrap{position:relative;padding-right:280px}.hero-portrait{position:absolute;right:0;top:50%;transform:translateY(-50%);width:220px;height:220px;object-fit:cover;object-position:center 35%;border-radius:50%;border:6px solid #ffffff30;box-shadow:0 12px 35px #0005}.visual-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.visual-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.visual-card img{width:100%;height:220px;object-fit:cover;display:block;background:#e7eeea}.visual-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cert-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.cert-card img{width:100%;height:200px;object-fit:contain;background:#f2f4f2;display:block}.cert-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#9ed5bf;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;max-width:800px;margin:18px 0}.hero h1 em{font-style:normal;color:#9ed5bf}.hero p{max-width:680px;color:#d2dfda;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;background:#a9dec7;color:#102b2b}.btn.alt{background:transparent;color:white;border:1px solid #ffffff70}
     section{padding:70px 0}.section-head{max-width:680px;margin-bottom:30px}.kicker{color:var(--green);text-transform:uppercase;font-size:.75rem;font-weight:800;letter-spacing:.15em}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:8px 0 12px}.section-head p,.muted{color:var(--muted)}
     .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.fact strong{display:block;color:var(--green);font-size:1.25rem}.fact span{font-size:.88rem;color:var(--muted)}
     .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{background:var(--mint);color:#185744;border-radius:30px;padding:7px 12px;font-size:.84rem;font-weight:650}
@@ -19,20 +19,20 @@
     .note{border-left:3px solid var(--gold);padding:12px 16px;background:#fff9ec;color:#675735;border-radius:0 8px 8px 0;font-size:.9rem;margin-top:22px}
     .contact{background:var(--mint)}.contact-inner{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}.contact h2{font-size:2rem;margin:5px 0}.contact p{color:#46645a;max-width:570px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{padding:10px 15px;border:1px solid #8ab6a3;border-radius:7px;text-decoration:none;font-weight:700}
     footer{padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:760px){.topbar{align-items:flex-start;gap:16px;flex-direction:column}.intro-grid,.cards{grid-template-columns:1fr}.areas{grid-template-columns:1fr}.hero{padding:65px 0}.facts{grid-template-columns:1fr 1fr}section{padding:54px 0}}
+    @media(max-width:760px){.topbar{align-items:flex-start;gap:16px;flex-direction:column}.intro-grid,.cards,.visual-grid,.cert-grid{grid-template-columns:1fr}.areas{grid-template-columns:1fr}.hero{padding:65px 0}.hero .wrap{padding-right:0}.hero-portrait{position:relative;top:auto;right:auto;transform:none;width:150px;height:150px;margin:0 0 24px}.facts{grid-template-columns:1fr 1fr}section{padding:54px 0}}
   </style>
 </head>
 <body>
   <header class="wrap topbar">
     <div class="brand">CLARA <span>OKOLI</span></div>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#visual-work">Maps</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
   </header>
   <main>
     <div class="hero">
       <div class="wrap">
-        <div class="eyebrow">GIS · Environmental Management · Data</div>
+        <img class="hero-portrait" src="assets/profile.jpeg" alt="Profile photograph" loading="eager"><div class="eyebrow">GIS · Environmental Management · Data</div>
         <h1>Turning spatial data into <em>meaningful insight.</em></h1>
         <p>I am a Geology graduate and Environmental Management postgraduate with an interest in GIS, geospatial analysis, remote sensing and data-led environmental decision-making.</p>
         <div class="actions">
@@ -93,6 +93,29 @@
           </article>
         </div>
         <div class="note"><strong>Research integrity:</strong> Project descriptions are summaries, not claims of independent validation or field verification. Add maps, charts, methods, datasets and final outputs to each project as portfolio evidence becomes available.</div>
+      </div>
+    </section>
+    <section id="visual-work">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Visual portfolio</div><h2>Maps and geospatial outputs</h2><p>Selected map images recovered from the earlier portfolio archive. Captions are provisional and can be refined with project context.</p></div>
+        <div class="visual-grid">
+          <article class="visual-card"><img src="assets/location-map-rivers-state.jpg" alt="Location map of Rivers State" loading="lazy"><p>Rivers State — location mapping</p></article>
+          <article class="visual-card"><img src="assets/msc-research-map.jpg" alt="Postgraduate research map" loading="lazy"><p>Postgraduate research — GIS output</p></article>
+          <article class="visual-card"><img src="assets/afikpo-sample-map.jpg" alt="Afikpo sample map" loading="lazy"><p>Afikpo — sample and spatial mapping</p></article>
+          <article class="visual-card"><img src="assets/afikpo-location-map.jpg" alt="Afikpo location map" loading="lazy"><p>Afikpo — location map</p></article>
+          <article class="visual-card"><img src="assets/geology-map.png" alt="Geological map" loading="lazy"><p>Geological mapping</p></article>
+          <article class="visual-card"><img src="assets/final-geology-map.jpg" alt="Final geological map" loading="lazy"><p>Geological map — final layout</p></article>
+          <article class="visual-card"><img src="assets/nigeria-creeks-map.png" alt="Nigeria creeks map" loading="lazy"><p>Nigeria — rivers and creeks mapping</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="certificates" style="background:#edf3ef">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Professional development</div><h2>Certificates</h2><p>Certificate images recovered from the previous portfolio. Please check each issuer, title and completion date before we add formal descriptions.</p></div>
+        <div class="cert-grid">
+          <article class="cert-card"><img src="assets/esri-spatial-certificate.jpg" alt="Esri spatial data science certificate" loading="lazy"><p>Esri — Spatial Data Science certificate</p></article>
+          <article class="cert-card"><img src="assets/excel-certificate-1.jpg" alt="Excel course certificate" loading="lazy"><p>Excel training certificate</p></article>
+        </div>
       </div>
     </section>
     <section id="skills">
