@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a GIS and Environmental Management professional showcasing geospatial analysis, remote sensing, environmental research and data analytics.">
+  <meta name="theme-color" content="#102b2b">
+  <title>Clara Okoli | GIS, Environment & Data Portfolio</title>
+  <style>
+    :root{--ink:#142b2b;--muted:#627574;--green:#176b57;--mint:#dcefe7;--paper:#f6f8f5;--white:#fff;--line:#dfe7e1;--gold:#d4a64e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--green)}
+    .hero{background:var(--ink);color:white;padding:84px 0 78px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#9ed5bf;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;max-width:800px;margin:18px 0}.hero h1 em{font-style:normal;color:#9ed5bf}.hero p{max-width:680px;color:#d2dfda;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;background:#a9dec7;color:#102b2b}.btn.alt{background:transparent;color:white;border:1px solid #ffffff70}
+    section{padding:70px 0}.section-head{max-width:680px;margin-bottom:30px}.kicker{color:var(--green);text-transform:uppercase;font-size:.75rem;font-weight:800;letter-spacing:.15em}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:8px 0 12px}.section-head p,.muted{color:var(--muted)}
+    .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.fact strong{display:block;color:var(--green);font-size:1.25rem}.fact span{font-size:.88rem;color:var(--muted)}
+    .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{background:var(--mint);color:#185744;border-radius:30px;padding:7px 12px;font-size:.84rem;font-weight:650}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;min-height:260px}.project .type{font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:800}.project h3{font-size:1.25rem;line-height:1.3;margin:10px 0}.project p{color:var(--muted);margin:0 0 15px}.project ul{padding-left:19px;color:var(--muted);font-size:.92rem}.status{display:inline-block;align-self:flex-start;margin-top:auto;padding:5px 9px;border-radius:20px;background:#edf3ef;color:#416455;font-size:.76rem;font-weight:700}
+    .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.area{background:white;border:1px solid var(--line);border-radius:12px;padding:21px}.area h3{margin:8px 0}.area p{color:var(--muted);font-size:.93rem}.icon{font-size:1.5rem}
+    .note{border-left:3px solid var(--gold);padding:12px 16px;background:#fff9ec;color:#675735;border-radius:0 8px 8px 0;font-size:.9rem;margin-top:22px}
+    .contact{background:var(--mint)}.contact-inner{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}.contact h2{font-size:2rem;margin:5px 0}.contact p{color:#46645a;max-width:570px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{padding:10px 15px;border:1px solid #8ab6a3;border-radius:7px;text-decoration:none;font-weight:700}
+    footer{padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.topbar{align-items:flex-start;gap:16px;flex-direction:column}.intro-grid,.cards{grid-template-columns:1fr}.areas{grid-template-columns:1fr}.hero{padding:65px 0}.facts{grid-template-columns:1fr 1fr}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <div class="brand">CLARA <span>OKOLI</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div class="eyebrow">GIS · Environmental Management · Data</div>
+        <h1>Turning spatial data into <em>meaningful insight.</em></h1>
+        <p>I am a Geology graduate and Environmental Management postgraduate with an interest in GIS, geospatial analysis, remote sensing and data-led environmental decision-making.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore my work</a>
+          <a class="btn alt" href="https://www.linkedin.com/in/clara-okoli-5558b411a/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Profile</div><h2>Geologist by degree. GIS analyst by career direction.</h2><p>My work sits at the intersection of the physical environment, geospatial technology and evidence-based analysis.</p></div>
+        <div class="intro-grid">
+          <div class="panel">
+            <p>I hold a BSc in Geology and an MSc in Environmental Management from Glasgow Caledonian University. My academic and practical interests include applying GIS and remote sensing to environmental monitoring, urban challenges and sustainable development.</p>
+            <p>I use geospatial tools to organise, analyse and communicate information, and I am continuing to develop my Python and broader data analytics capabilities.</p>
+            <p class="muted">I welcome opportunities in GIS and geospatial analysis, environmental consultancy, remote sensing, spatial data and related research.</p>
+          </div>
+          <div class="panel facts">
+            <div class="fact"><strong>BSc</strong><span>Geology</span></div>
+            <div class="fact"><strong>MSc</strong><span>Environmental Management</span></div>
+            <div class="fact"><strong>GIS</strong><span>Spatial analysis & mapping</span></div>
+            <div class="fact"><strong>Data</strong><span>Analysis & visualisation</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" style="background:#edf3ef">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Selected work</div><h2>Projects and applied research</h2><p>A selection of academic and practical work demonstrating how I approach spatial questions, environmental evidence and data communication.</p></div>
+        <div class="cards">
+          <article class="project">
+            <div class="type">GIS · Hydraulic modelling · MSc research</div>
+            <h3>Urban flood risk and channel obstruction — Silverburn, Glasgow</h3>
+            <p>Postgraduate research exploring how debris-related channel obstruction may influence water levels and flow behaviour in an urban watercourse.</p>
+            <ul><li>Used GIS datasets to support catchment and river reach analysis.</li><li>Developed a 1D Flood Modeller scenario approach.</li><li>Compared baseline, moderate and severe roughness scenarios.</li></ul>
+            <span class="status">Academic research project</span>
+          </article>
+          <article class="project">
+            <div class="type">Remote sensing · Environmental monitoring</div>
+            <h3>Mangrove vegetation monitoring — Bayelsa State, Nigeria</h3>
+            <p>A remote-sensing research concept examining changes in mangrove vegetation around selected river-estuary environments.</p>
+            <ul><li>Explores Sentinel-2 imagery and NDVI comparison for 2015 and 2024.</li><li>Focuses on the Nun River Estuary, Brass River and St. Nicholas River areas.</li><li>Designed as satellite-based analysis without primary field survey.</li></ul>
+            <span class="status">Research study / analysis development</span>
+          </article>
+          <article class="project">
+            <div class="type">GIS · Web mapping · Data visualisation</div>
+            <h3>Geospatial dashboards and spatial data communication</h3>
+            <p>Practical GIS work using mapping and dashboard tools to organise information and communicate patterns to an audience.</p>
+            <ul><li>Experience with ArcGIS Online dashboards and spatial data presentation.</li><li>Exposure to StoryMaps, Survey123 and web mapping workflows.</li><li>Interested in clear, accessible maps that support decisions.</li></ul>
+            <span class="status">Practical GIS experience</span>
+          </article>
+          <article class="project">
+            <div class="type">GIS · Remote sensing · Developing research</div>
+            <h3>Deforestation analysis — Rivers State, Nigeria</h3>
+            <p>An exploratory direction investigating how satellite imagery and spatial analysis can help assess land-cover and forest change.</p>
+            <ul><li>Explores Earth observation imagery and change-detection workflows.</li><li>Considers Landsat as an alternative where cloud conditions affect imagery.</li><li>Machine-learning methods are an area for further development.</li></ul>
+            <span class="status">Exploratory / in development</span>
+          </article>
+        </div>
+        <div class="note"><strong>Research integrity:</strong> Project descriptions are summaries, not claims of independent validation or field verification. Add maps, charts, methods, datasets and final outputs to each project as portfolio evidence becomes available.</div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Capabilities</div><h2>Tools and areas of interest</h2><p>A growing toolkit across geospatial analysis, environmental research and data handling.</p></div>
+        <div class="areas">
+          <div class="area"><div class="icon">⌖</div><h3>GIS & Geospatial</h3><p>Spatial analysis, mapping, geodatabases, web maps and dashboard communication.</p></div>
+          <div class="area"><div class="icon">◌</div><h3>Remote Sensing</h3><p>Satellite imagery, vegetation indices, land-cover monitoring and change analysis.</p></div>
+          <div class="area"><div class="icon">⌁</div><h3>Environment</h3><p>Environmental management, flood-risk research, monitoring and sustainability.</p></div>
+        </div>
+        <div class="skills">
+          <span class="chip">ArcGIS Pro</span><span class="chip">QGIS</span><span class="chip">Google Earth Engine</span><span class="chip">ArcGIS Online</span><span class="chip">StoryMaps</span><span class="chip">Survey123</span><span class="chip">Flood Modeller</span><span class="chip">Folium</span><span class="chip">Excel</span><span class="chip">Python — developing</span>
+        </div>
+      </div>
+    </section>
+    <section style="background:#edf3ef">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Professional focus</div><h2>Where I want to make a contribution</h2><p>I am interested in roles and collaborations where spatial evidence can help people understand places, manage environmental challenges and make informed decisions.</p></div>
+        <div class="areas">
+          <div class="area"><h3>GIS / Geospatial Analyst</h3><p>Spatial data preparation, analysis, mapping and geospatial reporting.</p></div>
+          <div class="area"><h3>Environmental Management</h3><p>Environmental assessment, monitoring, research and sustainability support.</p></div>
+          <div class="area"><h3>Data & Research</h3><p>Data cleaning, interpretation, visualisation and communicating findings.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div><div class="kicker">Get in touch</div><h2>Let’s connect.</h2><p>For GIS, environmental research, geospatial analysis and early-career opportunities, connect with me through LinkedIn or GitHub.</p></div>
+        <div class="contact-links"><a href="https://www.linkedin.com/in/clara-okoli-5558b411a/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Crystalapp26" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Clara Okoli</span><span>GIS · Environmental Management · Data Analytics</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
