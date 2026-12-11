@@ -10,7 +10,7 @@
     :root{--ink:#142b2b;--muted:#627574;--green:#176b57;--mint:#dcefe7;--paper:#f6f8f5;--white:#fff;--line:#dfe7e1;--gold:#d4a64e}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
     a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--green)}
-    .hero{background:var(--ink);color:white;padding:84px 0 78px;position:relative;overflow:hidden}.hero .wrap{position:relative;padding-right:280px}.hero-portrait{position:absolute;right:0;top:50%;transform:translateY(-50%);width:220px;height:220px;object-fit:cover;object-position:center 35%;border-radius:50%;border:6px solid #ffffff30;box-shadow:0 12px 35px #0005}.visual-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.visual-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.visual-card img{width:100%;height:220px;object-fit:cover;display:block;background:#e7eeea}.visual-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cert-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.cert-card img{width:100%;height:200px;object-fit:contain;background:#f2f4f2;display:block}.cert-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#9ed5bf;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;max-width:800px;margin:18px 0}.hero h1 em{font-style:normal;color:#9ed5bf}.hero p{max-width:680px;color:#d2dfda;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;background:#a9dec7;color:#102b2b}.btn.alt{background:transparent;color:white;border:1px solid #ffffff70}
+    .hero{background:var(--ink);color:white;padding:84px 0 78px;position:relative;overflow:hidden}.hero .wrap{position:relative;padding-right:410px}.hero-gallery{position:absolute;right:0;top:50%;transform:translateY(-50%);width:360px;z-index:2}.hero-slide{display:none;position:relative;overflow:hidden;border:1px solid #ffffff55;border-radius:16px;background:#183b37;box-shadow:0 18px 45px #0006}.hero-slide.active{display:block;animation:galleryFade .55s ease}.hero-slide img{display:block;width:100%;height:235px;object-fit:cover}.hero-slide figcaption{padding:10px 14px;color:#e8f4ef;font-size:.88rem;background:#102b2bee}.hero-gallery-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}.hero-gallery-controls button{border:1px solid #ffffff70;background:#ffffff18;color:white;border-radius:50%;width:36px;height:36px;font-size:1.1rem;cursor:pointer}.hero-gallery-dots{display:flex;gap:7px}.hero-gallery-dots button{width:9px;height:9px;padding:0;border:0;background:#ffffff60}.hero-gallery-dots button[aria-current="true"]{background:#a9dec7;transform:scale(1.3)}@keyframes galleryFade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.visual-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.visual-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.visual-card img{width:100%;height:220px;object-fit:cover;display:block;background:#e7eeea}.visual-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cert-card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.cert-card img{width:100%;height:200px;object-fit:contain;background:#f2f4f2;display:block}.cert-card p{padding:12px 15px;margin:0;color:var(--muted);font-size:.9rem}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#9ed5bf;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;max-width:800px;margin:18px 0}.hero h1 em{font-style:normal;color:#9ed5bf}.hero p{max-width:680px;color:#d2dfda;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;background:#a9dec7;color:#102b2b}.btn.alt{background:transparent;color:white;border:1px solid #ffffff70}
     section{padding:70px 0}.section-head{max-width:680px;margin-bottom:30px}.kicker{color:var(--green);text-transform:uppercase;font-size:.75rem;font-weight:800;letter-spacing:.15em}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:8px 0 12px}.section-head p,.muted{color:var(--muted)}
     .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.fact strong{display:block;color:var(--green);font-size:1.25rem}.fact span{font-size:.88rem;color:var(--muted)}
     .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{background:var(--mint);color:#185744;border-radius:30px;padding:7px 12px;font-size:.84rem;font-weight:650}
@@ -43,7 +43,7 @@
     @keyframes softGlow{from{text-shadow:0 0 0 #9ed5bf00}to{text-shadow:0 0 22px #9ed5bf55}}
     @media(max-width:760px){.menu-toggle{display:inline-block} .topbar{flex-direction:row;align-items:center;flex-wrap:wrap}.topbar nav{display:none;width:100%;padding:8px 0 12px;gap:8px 16px}.topbar nav.open{display:flex}.topbar nav a{padding:5px 0}.filter-btn{font-size:.82rem;padding:7px 11px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-    @media(max-width:760px){.topbar{align-items:flex-start;gap:16px;flex-direction:column}.intro-grid,.cards,.visual-grid,.cert-grid{grid-template-columns:1fr}.areas{grid-template-columns:1fr}.hero{padding:65px 0}.hero .wrap{padding-right:0}.hero-portrait{position:relative;top:auto;right:auto;transform:none;width:150px;height:150px;margin:0 0 24px}.facts{grid-template-columns:1fr 1fr}section{padding:54px 0}}
+    @media(max-width:760px){.topbar{align-items:flex-start;gap:16px;flex-direction:column}.intro-grid,.cards,.visual-grid,.cert-grid{grid-template-columns:1fr}.areas{grid-template-columns:1fr}.hero{padding:55px 0}.hero .wrap{padding-right:0}.hero-gallery{position:relative;top:auto;right:auto;transform:none;width:min(100%,520px);margin:0 0 30px}.hero-slide img{height:220px}.facts{grid-template-columns:1fr 1fr}section{padding:54px 0}}
   </style>
 </head>
 <body>
@@ -57,7 +57,7 @@
   <main>
     <div class="hero">
       <div class="wrap">
-        <img class="hero-portrait" src="assets/profile.jpeg" alt="Profile photograph" loading="eager"><div class="eyebrow">GIS · Environmental Management · Data</div>
+        <div class="hero-gallery" id="heroGallery" aria-label="Selected maps and geospatial work"><figure class="hero-slide active"><img src="assets/msc-research-map.jpg" alt="Map from postgraduate environmental research" loading="eager"><figcaption>Environmental research · Glasgow</figcaption></figure><figure class="hero-slide"><img src="assets/location-map-rivers-state.jpg" alt="Rivers State location map" loading="lazy"><figcaption>Rivers State · Location mapping</figcaption></figure><figure class="hero-slide"><img src="assets/nigeria-creeks-map.png" alt="Map showing rivers and creeks in Nigeria" loading="lazy"><figcaption>Nigeria · Rivers and creeks</figcaption></figure><figure class="hero-slide"><img src="assets/final-geology-map.jpg" alt="Final geological map layout" loading="lazy"><figcaption>Geological mapping · Final layout</figcaption></figure><figure class="hero-slide"><img src="assets/afikpo-sample-map.jpg" alt="Afikpo sample map" loading="lazy"><figcaption>Afikpo · Sample mapping</figcaption></figure><div class="hero-gallery-controls"><button type="button" id="heroPrev" aria-label="Previous image">‹</button><div class="hero-gallery-dots" id="heroDots" aria-label="Choose slide"><button type="button" aria-label="Show image 1" aria-current="true"></button><button type="button" aria-label="Show image 2" aria-current="false"></button><button type="button" aria-label="Show image 3" aria-current="false"></button><button type="button" aria-label="Show image 4" aria-current="false"></button><button type="button" aria-label="Show image 5" aria-current="false"></button></div><button type="button" id="heroNext" aria-label="Next image">›</button></div></div><div class="eyebrow">GIS · Environmental Management · Data</div>
         <h1>Turning spatial data into <em>meaningful insight.</em></h1>
         <p>I am a GIS and Data Analyst with over five years of experience supporting geospatial analysis, spatial data management and environmental research. I hold an MSc in Environmental Management and a BSc in Geology, with practical interests spanning remote sensing, mapping and data-led environmental decision-making.</p>
         <div class="actions">
@@ -208,6 +208,35 @@
   <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Hero map carousel
+    const heroGallery = document.getElementById('heroGallery');
+    if (heroGallery) {
+      const heroSlides = [...heroGallery.querySelectorAll('.hero-slide')];
+      const heroDots = [...heroGallery.querySelectorAll('.hero-gallery-dots button')];
+      let heroIndex = 0;
+      let heroTimer;
+      const showHeroSlide = index => {
+        heroIndex = (index + heroSlides.length) % heroSlides.length;
+        heroSlides.forEach((slide, i) => slide.classList.toggle('active', i === heroIndex));
+        heroDots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === heroIndex)));
+      };
+      const stopHeroTimer = () => clearInterval(heroTimer);
+      const startHeroTimer = () => {
+        stopHeroTimer();
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          heroTimer = setInterval(() => showHeroSlide(heroIndex + 1), 5000);
+        }
+      };
+      document.getElementById('heroPrev').addEventListener('click', () => { showHeroSlide(heroIndex - 1); startHeroTimer(); });
+      document.getElementById('heroNext').addEventListener('click', () => { showHeroSlide(heroIndex + 1); startHeroTimer(); });
+      heroDots.forEach((dot, i) => dot.addEventListener('click', () => { showHeroSlide(i); startHeroTimer(); }));
+      heroGallery.addEventListener('mouseenter', stopHeroTimer);
+      heroGallery.addEventListener('mouseleave', startHeroTimer);
+      heroGallery.addEventListener('focusin', stopHeroTimer);
+      heroGallery.addEventListener('focusout', startHeroTimer);
+      startHeroTimer();
+    }
 
     // Mobile navigation
     const menuToggle = document.getElementById('menuToggle');
